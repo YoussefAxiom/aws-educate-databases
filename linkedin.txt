@@ -1,0 +1,3 @@
+العنوان: Database normalisation: migrating a flat table to 3NF with proof
+الوصف: A migration from a flat orders table to a normalised schema, with tests that prove the totals are unchanged.
+المهارات: SQL, Database Design, Normalisation, SQLite
